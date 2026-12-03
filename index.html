@@ -1,0 +1,2214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Beatyfarm Clean Skin — Pele, Ativos, pH &amp; Estética Autoral</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #faf6f0;
+      --paper-alt: #f2f7fd;
+      --ink: #122338;
+      --ink-muted: #4b5f78;
+      --line: rgba(18, 35, 56, 0.16);
+      --line-strong: rgba(18, 35, 56, 0.34);
+      --blue-wash: #dcebff;
+      --blue-accent: #1f4e7d;
+      --rose-wash: #fae3ec;
+      --rose-soft: #f6d5e3;
+      --rose-accent: #8f294d;
+      --lilac-wash: #ebe5ff;
+      --lilac-accent: #453573;
+      --mint-wash: #dcf5ec;
+      --mint-accent: #14543f;
+    }
+
+    body.palette-blossom {
+      --paper: #fff9fb;
+      --paper-alt: #fdf1f5;
+      --ink: #241624;
+      --ink-muted: #5d495e;
+      --line: rgba(36, 22, 36, 0.16);
+      --line-strong: rgba(36, 22, 36, 0.34);
+      --blue-wash: #e5effc;
+      --blue-accent: #244e7a;
+      --rose-wash: #fad8e6;
+      --rose-soft: #f5c3d9;
+      --rose-accent: #96274e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(circle at 8% 6%, rgba(180, 214, 252, 0.36), transparent 40%),
+        radial-gradient(circle at 92% 14%, rgba(247, 196, 216, 0.28), transparent 38%),
+        radial-gradient(circle at 75% 90%, rgba(223, 213, 255, 0.32), transparent 42%);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.72;
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    select:focus-visible,
+    input:focus-visible,
+    label.option-item:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line-strong);
+      box-shadow: 0 4px 18px rgba(18, 35, 56, 0.04);
+    }
+
+    body.palette-blossom .masthead {
+      background: var(--paper);
+    }
+
+    .masthead-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 16px 0;
+      flex-wrap: wrap;
+    }
+
+    .kicker {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--blue-accent);
+      margin-bottom: 2px;
+    }
+
+    .brand-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(1.75rem, 2.6vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--ink);
+    }
+
+    .brand-title em {
+      font-style: italic;
+      color: var(--rose-accent);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding: 8px 12px;
+      border-radius: 6px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--ink);
+      background: var(--blue-wash);
+    }
+
+    .nav-link.active {
+      color: var(--ink);
+      border-bottom-color: var(--rose-accent);
+      background: transparent;
+    }
+
+    .btn-ghost,
+    .btn-solid,
+    .btn-rose {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.18s ease;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+    }
+
+    .btn-ghost:hover:not(:disabled) {
+      background: var(--blue-wash);
+      border-color: var(--ink);
+    }
+
+    .btn-ghost:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .btn-solid {
+      background: var(--ink);
+      color: var(--paper);
+      border: 1px solid var(--ink);
+    }
+
+    .btn-solid:hover {
+      background: var(--blue-accent);
+      border-color: var(--blue-accent);
+      transform: translateY(-1px);
+    }
+
+    .btn-rose {
+      background: var(--rose-accent);
+      color: #fff9fb;
+      border: 1px solid var(--rose-accent);
+    }
+
+    .btn-rose:hover {
+      background: var(--ink);
+      border-color: var(--ink);
+      transform: translateY(-1px);
+    }
+
+    .palette-btn {
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: var(--rose-wash);
+      color: var(--rose-accent);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.18s ease;
+    }
+
+    .palette-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 48px;
+      padding: 64px 0 68px;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tag-chip {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 4px;
+      background: var(--blue-wash);
+      color: var(--blue-accent);
+    }
+
+    .tag-chip.rose {
+      background: var(--rose-wash);
+      color: var(--rose-accent);
+    }
+
+    .tag-chip.lilac {
+      background: var(--lilac-wash);
+      color: var(--lilac-accent);
+    }
+
+    .tag-chip.mint {
+      background: var(--mint-wash);
+      color: var(--mint-accent);
+    }
+
+    .hero-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(2.6rem, 5.2vw, 4.1rem);
+      font-weight: 700;
+      line-height: 1.03;
+      letter-spacing: -0.015em;
+      margin: 20px 0 18px;
+      color: var(--ink);
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--blue-accent);
+    }
+
+    .hero-title .mark-rose {
+      background: linear-gradient(transparent 62%, var(--rose-wash) 62%);
+      padding: 0 4px;
+    }
+
+    .hero-copy {
+      font-size: 1.02rem;
+      color: var(--ink-muted);
+      max-width: 54ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-meta {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      padding-left: 14px;
+      border-left: 2px solid var(--rose-accent);
+    }
+
+    .hero-media {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .photo-box {
+      overflow: hidden;
+      border-radius: 14px;
+      border: 1px solid var(--line-strong);
+      background: var(--paper-alt);
+    }
+
+    .photo-box.hero-ratio {
+      aspect-ratio: 4 / 4.3;
+    }
+
+    .photo-box.banner-ratio {
+      aspect-ratio: 4 / 3;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      user-select: none;
+      -webkit-user-drag: none;
+      transition: transform 0.5s ease;
+    }
+
+    .photo-box:hover img {
+      transform: scale(1.03);
+    }
+
+    .photo-caption {
+      font-size: 0.83rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 2px;
+    }
+
+    .photo-caption strong {
+      color: var(--ink);
+    }
+
+    .section-band {
+      padding: 84px 0;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 84px;
+    }
+
+    .section-band:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px 24px;
+      align-items: baseline;
+      margin-bottom: 40px;
+    }
+
+    .section-index {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.5rem;
+      font-style: italic;
+      font-weight: 700;
+      color: var(--rose-accent);
+    }
+
+    .section-header h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(2.1rem, 3.8vw, 3rem);
+      font-weight: 700;
+      line-height: 1.08;
+      color: var(--ink);
+    }
+
+    .section-header p {
+      grid-column: 2;
+      font-size: 0.98rem;
+      color: var(--ink-muted);
+      max-width: 60ch;
+    }
+
+    .quick-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 14px 0 24px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+    }
+
+    .quick-bar span {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-right: 4px;
+    }
+
+    .chip-btn {
+      min-height: 38px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: transparent;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .chip-btn:hover {
+      background: var(--rose-wash);
+      border-color: var(--rose-accent);
+    }
+
+    .quiz-panel {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--line-strong);
+      border-radius: 16px;
+      padding: 36px;
+    }
+
+    .quiz-top {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .progress-rail {
+      flex: 1;
+      height: 6px;
+      background: var(--blue-wash);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: var(--ink);
+      transition: width 0.3s ease;
+    }
+
+    .question-heading {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .question-note {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+    }
+
+    .choices {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .option-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-height: 52px;
+      padding: 14px 18px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--paper);
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .option-item:hover {
+      border-color: var(--ink);
+      background: var(--paper-alt);
+      transform: translateX(3px);
+    }
+
+    .option-item input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 1.5px solid var(--ink-muted);
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+    }
+
+    .option-item.selected {
+      background: var(--blue-wash);
+      border-color: var(--ink);
+    }
+
+    .option-item.selected .dot {
+      border-color: var(--ink);
+      background: var(--ink);
+      box-shadow: inset 0 0 0 3.5px var(--blue-wash);
+    }
+
+    .option-label {
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .inline-notice {
+      display: none;
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: var(--rose-wash);
+      border-left: 3px solid var(--rose-accent);
+      color: var(--rose-accent);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .inline-notice.show {
+      display: block;
+    }
+
+    .quiz-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+
+    .result-view {
+      display: none;
+    }
+
+    .result-view.active {
+      display: block;
+      animation: fadeUp 0.3s ease;
+    }
+
+    .routine-columns {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--line-strong);
+      border-left: 1px solid var(--line-strong);
+      margin: 24px 0 28px;
+    }
+
+    .routine-cell {
+      padding: 20px;
+      border-right: 1px solid var(--line-strong);
+      border-bottom: 1px solid var(--line-strong);
+      background: var(--paper);
+    }
+
+    .routine-cell h4 {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue-accent);
+      margin-bottom: 6px;
+    }
+
+    .routine-cell p {
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+
+    .editorial-feature {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      align-items: center;
+      padding-bottom: 44px;
+      margin-bottom: 44px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .editorial-feature h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(1.7rem, 2.8vw, 2.25rem);
+      line-height: 1.12;
+      color: var(--ink);
+      margin: 12px 0 10px;
+    }
+
+    .editorial-feature p {
+      font-size: 0.96rem;
+      color: var(--ink-muted);
+    }
+
+    .folhetos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .folheto-card {
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid var(--line-strong);
+      border-radius: 14px;
+      padding: 28px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+    }
+
+    .folheto-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--ink);
+      background: rgba(255, 255, 255, 0.95);
+    }
+
+    .folheto-card.tone-blue {
+      border-top: 3px solid var(--blue-accent);
+      --sheet-accent: var(--blue-accent);
+    }
+
+    .folheto-card.tone-lilac {
+      border-top: 3px solid var(--lilac-accent);
+      --sheet-accent: var(--lilac-accent);
+    }
+
+    .folheto-card.tone-rose {
+      border-top: 3px solid var(--rose-accent);
+      --sheet-accent: var(--rose-accent);
+    }
+
+    .folheto-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .folheto-num {
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink-muted);
+    }
+
+    .folheto-card h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.68rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .folheto-card p {
+      font-size: 0.92rem;
+      line-height: 1.62;
+      color: var(--ink-muted);
+    }
+
+    .tab-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .tab-btn {
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--ink);
+    }
+
+    .tab-btn.active {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .tab-readout {
+      font-size: 0.87rem;
+      line-height: 1.55;
+      color: var(--ink);
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--sheet-accent, var(--ink));
+      min-height: 68px;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+
+    .tab-readout.is-swapping {
+      opacity: 0.35;
+      transform: translateY(2px);
+    }
+
+    .folheto-sensory-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--line);
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .sensory-seal {
+      font-weight: 700;
+      color: var(--sheet-accent, var(--ink));
+      letter-spacing: 0.04em;
+    }
+
+    .lab-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .lab-box {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--line-strong);
+      border-radius: 16px;
+      padding: 32px;
+    }
+
+    .lab-box h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.75rem;
+      line-height: 1.15;
+      color: var(--ink);
+      margin: 10px 0 8px;
+    }
+
+    .lab-box > p {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin-bottom: 20px;
+    }
+
+    .pair-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .select-input {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--line-strong);
+      background: var(--paper);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .plus-mark {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--rose-accent);
+    }
+
+    .readout-box {
+      padding: 18px;
+      border-radius: 10px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      font-size: 0.92rem;
+    }
+
+    .status-pill {
+      display: inline-block;
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    .status-pill.ok {
+      background: var(--mint-wash);
+      color: var(--mint-accent);
+    }
+
+    .status-pill.note {
+      background: var(--lilac-wash);
+      color: var(--lilac-accent);
+    }
+
+    .ph-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .ph-readout-tag {
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .ph-band {
+      height: 7px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--lilac-wash) 0%, var(--mint-wash) 30%, var(--mint-wash) 54%, var(--blue-wash) 78%, var(--rose-wash) 100%);
+      margin: 18px 0 8px;
+    }
+
+    .ph-range {
+      width: 100%;
+      min-height: 36px;
+      accent-color: var(--ink);
+      cursor: pointer;
+    }
+
+    .ph-ticks {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      margin: 6px 0 18px;
+    }
+
+    .footnote {
+      margin-top: 12px;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .notes-strip {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      padding-top: 32px;
+      border-top: 1px solid var(--line);
+    }
+
+    .note-col span {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--rose-accent);
+      margin-bottom: 6px;
+    }
+
+    .note-col h4 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.35rem;
+      line-height: 1.18;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .note-col p {
+      font-size: 0.89rem;
+      color: var(--ink-muted);
+    }
+
+    .story-layout {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .story-body p {
+      font-size: 1rem;
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .pull-quote {
+      margin-top: 22px;
+      padding: 18px 22px;
+      background: var(--rose-wash);
+      border-left: 3px solid var(--rose-accent);
+      border-radius: 0 10px 10px 0;
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-size: 1.35rem;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .story-side {
+      padding: 28px 24px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid var(--line-strong);
+    }
+
+    .story-side h4 {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue-accent);
+      margin-bottom: 14px;
+    }
+
+    .story-side ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+
+    .story-side li {
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .story-side li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .story-cta {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 22px;
+      font-weight: 700;
+    }
+
+    .colophon {
+      padding: 68px 0 44px;
+      border-top: 2px solid var(--rose-accent);
+      background:
+        linear-gradient(180deg, rgba(250, 227, 236, 0.92) 0%, rgba(246, 213, 227, 0.96) 100%);
+      position: relative;
+    }
+
+    .footer-top-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr 0.8fr;
+      gap: 44px;
+      align-items: start;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(36, 22, 36, 0.16);
+    }
+
+    .footer-cta-kicker {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--rose-accent);
+      margin-bottom: 10px;
+    }
+
+    .footer-cta-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(1.95rem, 3.2vw, 2.65rem);
+      font-weight: 700;
+      line-height: 1.08;
+      color: var(--ink);
+      margin-bottom: 22px;
+    }
+
+    .footer-cta-title em {
+      font-style: italic;
+      color: var(--lilac-accent);
+    }
+
+    .footer-cta-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-col-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--rose-accent);
+      margin-bottom: 14px;
+    }
+
+    .footer-nav-list,
+    .footer-social-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-nav-list a,
+    .footer-social-list a {
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 0;
+      border-bottom: 1px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .footer-nav-list a:hover,
+    .footer-social-list a:hover {
+      color: var(--rose-accent);
+      border-bottom-color: var(--rose-accent);
+      transform: translateX(3px);
+    }
+
+    .footer-brand-oversized {
+      padding: 28px 0 22px;
+      border-bottom: 1px solid rgba(36, 22, 36, 0.14);
+      overflow: hidden;
+    }
+
+    .footer-oversized-word {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(2.8rem, 8.8vw, 7.2rem);
+      font-weight: 700;
+      line-height: 0.95;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      user-select: none;
+    }
+
+    .footer-oversized-word em {
+      font-style: italic;
+      color: var(--rose-accent);
+    }
+
+    .footer-legal-bar {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.83rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-legal-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-legal-links a {
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+
+    .footer-legal-links a:hover {
+      color: var(--rose-accent);
+      border-bottom-color: var(--rose-accent);
+    }
+
+    .privacy-drawer {
+      display: none;
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid var(--line-strong);
+      font-size: 0.84rem;
+      line-height: 1.58;
+      color: var(--ink);
+    }
+
+    .privacy-drawer.open {
+      display: block;
+      animation: fadeUp 0.22s ease;
+    }
+
+    .cookie-banner {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 45;
+      max-width: 360px;
+      background: var(--paper);
+      border: 1px solid var(--line-strong);
+      border-top: 3px solid var(--rose-accent);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 12px 28px rgba(18, 35, 56, 0.14);
+      display: none;
+    }
+
+    .cookie-banner.show {
+      display: block;
+      animation: fadeUp 0.25s ease;
+    }
+
+    .cookie-banner p {
+      font-size: 0.86rem;
+      line-height: 1.52;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .cookie-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 900px) {
+      .hero,
+      .editorial-feature,
+      .lab-grid,
+      .story-layout,
+      .footer-top-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .folhetos-grid,
+      .notes-strip,
+      .routine-columns {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .masthead {
+        position: static;
+      }
+
+      .hero {
+        padding: 40px 0 44px;
+      }
+
+      .section-band {
+        padding: 56px 0;
+        scroll-margin-top: 24px;
+      }
+
+      .section-header {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        margin-bottom: 28px;
+      }
+
+      .section-header p {
+        grid-column: 1;
+      }
+
+      .quiz-panel,
+      .lab-box,
+      .story-side {
+        padding: 22px 18px;
+      }
+
+      .pair-row {
+        grid-template-columns: 1fr;
+      }
+
+      .plus-mark {
+        text-align: center;
+      }
+
+      .nav-link {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+      }
+
+      .cookie-banner {
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+        max-width: none;
+      }
+    }
+  </style>
+</head>
+<body id="topo">
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div>
+        <span class="kicker">Beatyfarm • Caderno de Pele &amp; Formulação</span>
+        <a href="#topo" style="text-decoration: none;">
+          <div class="brand-title">Beatyfarm <em>Clean Skin</em></div>
+        </a>
+      </div>
+
+      <div class="masthead-right">
+        <nav class="nav-links" aria-label="Seções do site">
+          <a href="#diagnostico" class="nav-link active" data-section="diagnostico">01 Diagnóstico</a>
+          <a href="#guia" class="nav-link" data-section="guia">02 Ativos</a>
+          <a href="#bancada" class="nav-link" data-section="bancada">03 Bancada</a>
+          <a href="#historia" class="nav-link" data-section="historia">04 História</a>
+        </nav>
+
+        <button type="button" id="paletteBtn" class="palette-btn" aria-pressed="false">
+          ♡ Papel Rosado
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-label="Apresentação">
+      <div>
+        <span class="tag-chip">Edição Autoral • Skincare &amp; Ciência</span>
+        <h1 class="hero-title">
+          Skincare sem achismo: <em>ciência da pele</em> com <span class="mark-rose">toque sensorial</span>
+        </h1>
+        <p class="hero-copy">
+          Um caderno interativo feito para quem quer entender o próprio ritmo de
+          cuidado — unindo um diagnóstico em 7 etapas, folhetos de ativos, leitura
+          de pH e compatibilidade sem excesso de promessas.
+        </p>
+        <div class="hero-actions">
+          <a href="#diagnostico" class="btn-solid">Iniciar Diagnóstico</a>
+          <span class="hero-meta">Rotina em 4 passos + resumo copiável em ~1 min</span>
+        </div>
+      </div>
+
+      <figure class="hero-media">
+        <div class="photo-box hero-ratio">
+          <img
+            src="assets/cleanyourface.jpg"
+            alt="Rotina de limpeza suave com água na pele do rosto"
+            draggable="false"
+            loading="eager"
+          />
+        </div>
+        <figcaption class="photo-caption">
+          <span><strong>Base do ritual:</strong> limpeza gentil que preserva a barreira.</span>
+          <span>Ref. 01</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="diagnostico" class="section-band">
+      <div class="section-header">
+        <span class="section-index">01</span>
+        <div>
+          <h2>Diagnóstico da Sua Pele</h2>
+          <p>Responda às 7 perguntas ou aplique um atalho rápido para estruturar limpeza, tratamento, textura e proteção.</p>
+        </div>
+      </div>
+
+      <div class="quick-bar" role="group" aria-label="Atalhos rápidos">
+        <span>Atalhos:</span>
+        <button type="button" class="chip-btn" data-preset="oleosa_sensivel">Oleosa &amp; sensibilizada</button>
+        <button type="button" class="chip-btn" data-preset="seca_barreira">Seca &amp; barreira</button>
+        <button type="button" class="chip-btn" data-preset="mista_uniformizar">Mista &amp; uniformização</button>
+      </div>
+
+      <div class="quiz-panel">
+        <div id="quizContainer">
+          <div class="quiz-top">
+            <span id="stepBadge" class="tag-chip">PERGUNTA 1 DE 7</span>
+            <div class="progress-rail" aria-label="Progresso do diagnóstico">
+              <div id="progressBar" class="progress-bar" style="width: 14.28%;"></div>
+            </div>
+          </div>
+
+          <h3 id="questionTitle" class="question-heading"></h3>
+          <p id="questionNote" class="question-note"></p>
+
+          <div id="optionsList" class="choices" role="radiogroup" aria-labelledby="questionTitle"></div>
+
+          <div id="quizNotice" class="inline-notice" role="alert" aria-live="polite">
+            Selecione uma opção antes de avançar.
+          </div>
+
+          <div class="quiz-actions">
+            <button type="button" id="prevBtn" class="btn-ghost" disabled>← Voltar</button>
+            <button type="button" id="nextBtn" class="btn-solid">Próxima →</button>
+          </div>
+        </div>
+
+        <div id="resultView" class="result-view" aria-live="polite">
+          <span class="tag-chip mint">✓ Rotina Estruturada</span>
+          <h3 id="resultHeadline" class="question-heading" style="margin-top: 14px;"></h3>
+          <p id="resultSummary" class="question-note"></p>
+
+          <div id="routineGrid" class="routine-columns"></div>
+
+          <div class="quiz-actions">
+            <button type="button" id="restartBtn" class="btn-ghost">Refazer diagnóstico</button>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <button type="button" id="copyBtn" class="btn-ghost">Copiar rotina</button>
+              <a href="#guia" class="btn-solid">Ver Ativos →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="guia" class="section-band">
+      <div class="section-header">
+        <span class="section-index">02</span>
+        <div>
+          <h2>Folhetos &amp; Ativos</h2>
+          <p>Fichas sensoriais para alternar entre faixa de pH e ação, veículo e cuidados de uso.</p>
+        </div>
+      </div>
+
+      <div class="editorial-feature">
+        <figure class="photo-box banner-ratio">
+          <img
+            src="assets/pele.jpg"
+            alt="Textura cremosa aplicada suavemente sobre a pele"
+            draggable="false"
+            loading="lazy"
+          />
+        </figure>
+        <div>
+          <span class="tag-chip rose">Textura &amp; Adesão</span>
+          <h3>O veículo define o conforto no dia a dia</h3>
+          <p>
+            Fórmulas bem pensadas equilibram ativos e veículo — gel leve, emulsão
+            fluida ou creme nutritivo — para que a aplicação seja agradável e
+            compatível com o ritmo da sua pele.
+          </p>
+        </div>
+      </div>
+
+      <div class="folhetos-grid">
+        <article class="folheto-card tone-blue">
+          <div>
+            <div class="folheto-meta">
+              <span class="tag-chip">Barreira &amp; Conforto</span>
+              <span class="folheto-num">Folheto 01</span>
+            </div>
+            <h3>Ceramidas + Pantenol + Ácido Hialurônico</h3>
+            <p>Apoia a retenção hídrica e o conforto da barreira cutânea em rotinas que pedem acolhimento.</p>
+          </div>
+          <div>
+            <div class="tab-row" role="tablist" aria-label="Abas de Ceramidas, Pantenol e Ácido Hialurônico">
+              <button type="button" class="tab-btn active" aria-selected="true" data-info="Referência de pH: 5,0 – 5,8 • Auxilia na hidratação da superfície e no conforto da barreira.">pH &amp; Ação</button>
+              <button type="button" class="tab-btn" aria-selected="false" data-info="Veículo: Sérum aquoso ou loção fluida de rápida absorção.">Veículo</button>
+              <button type="button" class="tab-btn" aria-selected="false" data-info="Cuidado: Ótimo aliado após exposição solar ou dias com ativos renovadores.">Cuidados</button>
+            </div>
+            <div class="tab-readout">Referência de pH: 5,0 – 5,8 • Auxilia na hidratação da superfície e no conforto da barreira.</div>
+            <div class="folheto-sensory-foot">
+              <span class="sensory-seal">✦ Toque macio &amp; acolhedor</span>
+              <span>Diurno / Noturno</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="folheto-card tone-lilac">
+          <div>
+            <div class="folheto-meta">
+              <span class="tag-chip lilac">Equilíbrio &amp; Brilho</span>
+              <span class="folheto-num">Folheto 02</span>
+            </div>
+            <h3>Niacinamida 5% + Zinco PCA</h3>
+            <p>Ajuda a modular a aparência da oleosidade e dos poros mantendo boa tolerância diária.</p>
+          </div>
+          <div>
+            <div class="tab-row" role="tablist" aria-label="Abas de Niacinamida 5% e Zinco PCA">
+              <button type="button" class="tab-btn active" aria-selected="true" data-info="Referência de pH: 5,5 – 6,5 • Favorece o equilíbrio do brilho e a uniformidade da pele.">pH &amp; Ação</button>
+              <button type="button" class="tab-btn" aria-selected="false" data-info="Veículo: Gel-creme leve ou sérum aquoso oil-free.">Veículo</button>
+              <button type="button" class="tab-btn" aria-selected="false" data-info="Cuidado: Em peles reativas, observe a concentração e introduza aos poucos.">Cuidados</button>
+            </div>
+            <div class="tab-readout">Referência de pH: 5,5 – 6,5 • Favorece o equilíbrio do brilho e a uniformidade da pele.</div>
+            <div class="folheto-sensory-foot">
+              <span class="sensory-seal">✦ Acabamento leve &amp; seco</span>
+              <span>Uso diário</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="folheto-card tone-rose">
+          <div>
+            <div class="folheto-meta">
+              <span class="tag-chip rose">Renovação Suave</span>
+              <span class="folheto-num">Folheto 03</span>
+            </div>
+            <h3>Ácido Mandélico / PHA</h3>
+            <p>Promove renovação delicada da textura com perfil mais gentil para quem busca viço.</p>
+          </div>
+          <div>
+            <div class="tab-row" role="tablist" aria-label="Abas de Ácido Mandélico e PHA">
+              <button type="button" class="tab-btn active" aria-selected="true" data-info="Referência de pH: 3,8 – 4,5 • Renovação suave da superfície com ação gentil.">pH &amp; Ação</button>
+              <button type="button" class="tab-btn" aria-selected="false" data-info="Veículo: Solução leve ou gel fluido noturno.">Veículo</button>
+              <button type="button" class="tab-btn" aria-selected="false" data-info="Cuidado: Prefira à noite e mantenha protetor solar durante o dia.">Cuidados</button>
+            </div>
+            <div class="tab-readout">Referência de pH: 3,8 – 4,5 • Renovação suave da superfície com ação gentil.</div>
+            <div class="folheto-sensory-foot">
+              <span class="sensory-seal">✦ Viço &amp; textura uniforme</span>
+              <span>Ritmo noturno</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bancada" class="section-band">
+      <div class="section-header">
+        <span class="section-index">03</span>
+        <div>
+          <h2>Bancada de pH, Ativos &amp; Cuidados</h2>
+          <p>Observe como os ingredientes se combinam, explore as faixas de pH e revise pontos práticos de formulação.</p>
+        </div>
+      </div>
+
+      <div class="lab-grid">
+        <div class="lab-box">
+          <span class="tag-chip">Compatibilidade</span>
+          <h3>Diálogo entre Ativos</h3>
+          <p>Escolha dois ativos para ver a dinâmica na rotina e o ponto de atenção.</p>
+
+          <div class="pair-row">
+            <select id="activeA" class="select-input" aria-label="Primeiro ativo">
+              <option value="niacinamida">Niacinamida 5%</option>
+              <option value="ceramidas">Ceramidas + Pantenol</option>
+              <option value="pha">Ácido Mandélico / PHA</option>
+              <option value="hialuronico">Ácido Hialurônico</option>
+            </select>
+
+            <span class="plus-mark" aria-hidden="true">+</span>
+
+            <select id="activeB" class="select-input" aria-label="Segundo ativo">
+              <option value="ceramidas" selected>Ceramidas + Pantenol</option>
+              <option value="niacinamida">Niacinamida 5%</option>
+              <option value="pha">Ácido Mandélico / PHA</option>
+              <option value="hialuronico">Ácido Hialurônico</option>
+            </select>
+          </div>
+
+          <div id="comboResult" class="readout-box" aria-live="polite"></div>
+        </div>
+
+        <div id="identificador-ph" class="lab-box" style="scroll-margin-top: 84px;">
+          <div class="ph-top">
+            <div>
+              <span class="tag-chip lilac">Manto Ácido</span>
+              <h3>Régua de pH</h3>
+            </div>
+            <span id="phBadge" class="ph-readout-tag" aria-live="polite">pH 5.5 • Fisiológico</span>
+          </div>
+
+          <div class="ph-band" aria-hidden="true"></div>
+
+          <input
+            type="range"
+            id="phSlider"
+            class="ph-range"
+            min="3.0"
+            max="8.0"
+            step="0.1"
+            value="5.5"
+            aria-label="Valor de pH de 3.0 a 8.0"
+          />
+
+          <div class="ph-ticks">
+            <span>3.0 Ácido</span>
+            <span>4.7–5.5 Fisiológico</span>
+            <span>7.0 Neutro</span>
+            <span>8.0 Alcalino</span>
+          </div>
+
+          <div id="phInfoBox" class="readout-box" aria-live="polite"></div>
+          <p class="footnote">
+            Referência educativa: veículo, concentração e sensibilidade individual alteram a resposta na pele.
+          </p>
+        </div>
+      </div>
+
+      <div class="notes-strip">
+        <article class="note-col">
+          <span>Nota 01</span>
+          <h4>Menos camadas, mais clareza</h4>
+          <p>Acumular ativos de uma vez dificulta entender o que traz benefício e eleva o risco de irritação.</p>
+        </article>
+        <article class="note-col">
+          <span>Nota 02</span>
+          <h4>pH não explica tudo sozinho</h4>
+          <p>Base limpadora, conservantes e concentração final definem como a fórmula se comporta.</p>
+        </article>
+        <article class="note-col">
+          <span>Nota 03</span>
+          <h4>Ritmo constante</h4>
+          <p>Regularidade simples costuma funcionar melhor do que trocas frequentes sem tempo de observação.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="historia" class="section-band">
+      <div class="section-header">
+        <span class="section-index">04</span>
+        <div>
+          <h2>Por que eu criei este projeto</h2>
+          <p>Um olhar autoral unindo curiosidade por formulações, cuidado com a pele e construção web.</p>
+        </div>
+      </div>
+
+      <div class="story-layout">
+        <div class="story-body">
+          <p>
+            Eu sou <strong>Laura Beatriz Borges</strong> — apaixonada pelo universo da
+            Farmácia, pela lógica por trás das formulações e pela liberdade de
+            criar na web com a minha própria estética.
+          </p>
+          <p>
+            Desenvolvi o <strong>Beatyfarm Clean Skin</strong> porque sempre gostei de
+            entender como as escolhas se conectam: por que uma textura assenta
+            melhor, como o pH se relaciona com a barreira da pele e como tornar
+            informações técnicas mais leves e acessíveis.
+          </p>
+          <blockquote class="pull-quote">
+            “Quando ciência e sensorial caminham juntos, cuidar da pele vira uma escolha consciente — não uma corrida de tendências.”
+          </blockquote>
+        </div>
+
+        <aside class="story-side">
+          <h4>Assinatura do Caderno</h4>
+          <ul>
+            <li><strong>Base técnica com clareza:</strong> conceitos de rotina e pH traduzidos sem complicação.</li>
+            <li><strong>Estética editorial:</strong> espaço em branco, divisórias sutis e tons acolhedores.</li>
+            <li><strong>Feito para explorar:</strong> quiz guiado, abas de ativos e simuladores simples.</li>
+          </ul>
+          <a href="#diagnostico" class="btn-solid story-cta">Ir para o diagnóstico ↑</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer id="rodape" class="colophon" aria-label="Rodapé do projeto">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div>
+          <span class="footer-cta-kicker">♡ Convite de Encerramento</span>
+          <h2 class="footer-cta-title">
+            Sua pele pede leveza, não <em>fórmulas complicadas</em>
+          </h2>
+          <div class="footer-cta-row">
+            <a href="#diagnostico" class="btn-rose">Montar minha rotina →</a>
+            <a href="#topo" class="btn-ghost">Voltar ao topo ↑</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Navegação</h3>
+          <ul class="footer-nav-list">
+            <li><a href="#diagnostico">Diagnóstico em 7 passos</a></li>
+            <li><a href="#guia">Folhetos &amp; ativos</a></li>
+            <li><a href="#bancada">Bancada de pH &amp; compatibilidade</a></li>
+            <li><a href="#historia">Por que eu criei este projeto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">LinkedIn</h3>
+          <ul class="footer-social-list">
+            <li>
+              <a href="https://www.linkedin.com/in/laurabeatriz-farmacia" target="_blank" rel="noopener noreferrer">
+                LinkedIn • Laura Beatriz ↗
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-brand-oversized" aria-hidden="true">
+        <div class="footer-oversized-word">Beatyfarm <em>Clean Skin</em></div>
+      </div>
+
+      <div class="footer-legal-bar">
+        <span>© 2026 Laura Beatriz Borges • Projeto autoral educativo (não substitui orientação profissional).</span>
+        <div class="footer-legal-links">
+          <button type="button" id="togglePrivacyBtn" class="chip-btn" aria-expanded="false" aria-controls="privacyDrawer">
+            Política de Privacidade
+          </button>
+          <a href="#topo">Topo ↑</a>
+        </div>
+      </div>
+
+      <div id="privacyDrawer" class="privacy-drawer" role="region" aria-label="Política de Privacidade">
+        Este site autoral salva apenas as respostas do seu diagnóstico e o aceite de cookies no seu próprio navegador para manter a experiência ativa. Nenhuma informação pessoal é enviada a servidores externos por este caderno.
+      </div>
+    </div>
+  </footer>
+
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Aviso de cookies">
+    <p>Este site usa cookies para salvar suas escolhas da rotina e preferências visuais.</p>
+    <div class="cookie-actions">
+      <button type="button" id="acceptCookiesBtn" class="btn-rose" style="min-height: 38px; padding: 8px 16px; font-size: 0.82rem;">
+        Aceitar cookies
+      </button>
+    </div>
+  </div>
+
+  <script>
+    "use strict";
+
+    const STORAGE_KEY = "beatyfarm_clean_skin_v5_answers";
+    const COOKIE_ACCEPTED_KEY = "beatyfarm_cookies_accepted";
+
+    // Allowlists rígidas para evitar injeção de valores adulterados do armazenamento local
+    const ALLOWED_VALUES = new Set([
+      "oleosa", "seca", "mista", "normal",
+      "sensivel", "moderada", "resistente",
+      "acne", "hidratacao", "uniformizar", "manutencao",
+      "gel", "locao", "creme",
+      "alta", "baixa",
+      "3passos", "4passos",
+      "sem_acido", "acido_suave", "acido_forte"
+    ]);
+
+    const ALLOWED_PRESETS = new Set([
+      "oleosa_sensivel",
+      "seca_barreira",
+      "mista_uniformizar"
+    ]);
+
+    const ALLOWED_ACTIVES = new Set([
+      "niacinamida",
+      "ceramidas",
+      "pha",
+      "hialuronico"
+    ]);
+
+    function escapeText(value) {
+      return String(value ?? "");
+    }
+
+    function hasAcceptedCookies() {
+      try {
+        if (localStorage.getItem(COOKIE_ACCEPTED_KEY) === "1") return true;
+      } catch (e) {}
+      return document.cookie.includes("beatyfarm_cookies=1");
+    }
+
+    function acceptCookies() {
+      try {
+        localStorage.setItem(COOKIE_ACCEPTED_KEY, "1");
+      } catch (e) {}
+      try {
+        const secureFlag = window.location.protocol === "https:" ? "; Secure" : "";
+        document.cookie = `beatyfarm_cookies=1; max-age=2592000; path=/; SameSite=Lax${secureFlag}`;
+      } catch (e) {}
+      saveAnswers(answers);
+      cookieBanner.classList.remove("show");
+    }
+
+    const questions = [
+      {
+        title: "1. Como a tua pele costuma comportar-se ao longo do dia?",
+        note: "Ajuda a alinhar limpeza, hidratação e veículos ao perfil cutâneo.",
+        options: [
+          { label: "Oleosa", desc: "brilho frequente, poros aparentes ou tendência a acne", value: "oleosa" },
+          { label: "Seca", desc: "sensação de repuxamento ou descamação", value: "seca" },
+          { label: "Mista", desc: "zona T mais oleosa e bochechas mais secas/normais", value: "mista" },
+          { label: "Normal / Equilibrada", desc: "conforto ao longo do dia sem excessos", value: "normal" }
+        ]
+      },
+      {
+        title: "2. Como a pele reage a novos produtos ou mudanças de clima?",
+        note: "Define o nível de cautela e a preferência por fórmulas mais suaves.",
+        options: [
+          { label: "Muito sensível", desc: "fica vermelha, pinica ou irrita facilmente", value: "sensivel" },
+          { label: "Moderadamente reativa", desc: "sensibiliza apenas com ácidos fortes ou fragrâncias", value: "moderada" },
+          { label: "Resistente", desc: "raramente apresenta desconforto ou vermelhidão", value: "resistente" }
+        ]
+      },
+      {
+        title: "3. Qual é o teu objetivo principal neste momento?",
+        note: "Direciona o foco principal da rotina.",
+        options: [
+          { label: "Controle de oleosidade e acne", desc: "reduzir brilho e desobstruir poros", value: "acne" },
+          { label: "Hidratação profunda e barreira", desc: "devolver viço, maciez e conforto", value: "hidratacao" },
+          { label: "Uniformização e luminosidade", desc: "suavizar marcas e melhorar a textura", value: "uniformizar" },
+          { label: "Manutenção e prevenção", desc: "rotina básica limpa e equilibrada", value: "manutencao" }
+        ]
+      },
+      {
+        title: "4. Qual textura sensorial te dá mais prazer ao aplicar?",
+        note: "A melhor rotina é aquela que você consegue usar com constância.",
+        options: [
+          { label: "Gel ou sérum aquoso", desc: "toque seco, refrescante e absorção imediata", value: "gel" },
+          { label: "Loção fluida / emulsão leve", desc: "equilíbrio entre leveza e maciez", value: "locao" },
+          { label: "Creme envolvente", desc: "nutrição rica e sensação acolhedora", value: "creme" }
+        ]
+      },
+      {
+        title: "5. Como é a tua exposição diária ao sol e telas?",
+        note: "Orienta a fotoproteção e o ritmo diurno.",
+        options: [
+          { label: "Alta exposição externa", desc: "sol direto ao ar livre ou deslocamentos longos", value: "alta" },
+          { label: "Moderada / ambientes internos", desc: "próximo a janelas e uso intenso de telas", value: "moderada" },
+          { label: "Baixa exposição", desc: "maior parte do dia em locais fechados", value: "baixa" }
+        ]
+      },
+      {
+        title: "6. Quantos passos você consegue manter com constância?",
+        note: "Evita excesso de produtos e favorece a adesão.",
+        options: [
+          { label: "Essencial (3 passos)", desc: "limpar, hidratar e proteger", value: "3passos" },
+          { label: "Intermediária (4 passos)", desc: "inclui um ativo de tratamento direcionado", value: "4passos" }
+        ]
+      },
+      {
+        title: "7. Você já utiliza algum ácido ou ativo renovador à noite?",
+        note: "Ajuda a pensar no ritmo de introdução e conforto.",
+        options: [
+          { label: "Não uso ácidos atualmente", desc: "prefiro começar com fórmulas suaves", value: "sem_acido" },
+          { label: "Uso ácidos suaves (PHA / Mandélico)", desc: "1 a 3 vezes por semana", value: "acido_suave" },
+          { label: "Uso ativos mais intensos", desc: "fórmulas renovadoras mais potentes", value: "acido_forte" }
+        ]
+      }
+    ];
+
+    function sanitizeAnswers(arr) {
+      if (!Array.isArray(arr) || arr.length !== questions.length) {
+        return new Array(questions.length).fill(null);
+      }
+      return arr.map((v) => (typeof v === "string" && ALLOWED_VALUES.has(v) ? v : null));
+    }
+
+    function loadAnswers() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return new Array(questions.length).fill(null);
+        return sanitizeAnswers(JSON.parse(raw));
+      } catch (e) {}
+      return new Array(questions.length).fill(null);
+    }
+
+    function saveAnswers(data) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(sanitizeAnswers(data)));
+      } catch (e) {}
+    }
+
+    let step = 0;
+    const answers = loadAnswers();
+    let routineText = "";
+
+    const stepBadge = document.getElementById("stepBadge");
+    const progressBar = document.getElementById("progressBar");
+    const questionTitle = document.getElementById("questionTitle");
+    const questionNote = document.getElementById("questionNote");
+    const optionsList = document.getElementById("optionsList");
+    const quizNotice = document.getElementById("quizNotice");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const quizContainer = document.getElementById("quizContainer");
+    const resultView = document.getElementById("resultView");
+    const copyBtn = document.getElementById("copyBtn");
+
+    function renderStep() {
+      const q = questions[step];
+      stepBadge.textContent = `PERGUNTA ${step + 1} DE ${questions.length}`;
+      progressBar.style.width = `${((step + 1) / questions.length) * 100}%`;
+      questionTitle.textContent = q.title;
+      questionNote.textContent = q.note;
+      quizNotice.classList.remove("show");
+
+      optionsList.replaceChildren();
+      q.options.forEach((opt, idx) => {
+        const active = answers[step] === opt.value;
+        const id = `q_${step}_o_${idx}`;
+        const label = document.createElement("label");
+        label.className = `option-item${active ? " selected" : ""}`;
+        label.setAttribute("for", id);
+
+        const radio = document.createElement("input");
+        radio.type = "radio";
+        radio.id = id;
+        radio.name = `q_${step}`;
+        radio.value = opt.value;
+        radio.checked = active;
+
+        const dot = document.createElement("span");
+        dot.className = "dot";
+        dot.setAttribute("aria-hidden", "true");
+
+        const textWrap = document.createElement("span");
+        textWrap.className = "option-label";
+
+        const strong = document.createElement("strong");
+        strong.textContent = opt.label;
+
+        const descNode = document.createTextNode(` — ${opt.desc}`);
+
+        textWrap.appendChild(strong);
+        textWrap.appendChild(descNode);
+        label.appendChild(radio);
+        label.appendChild(dot);
+        label.appendChild(textWrap);
+
+        label.addEventListener("click", () => {
+          answers[step] = opt.value;
+          saveAnswers(answers);
+          renderStep();
+        });
+        optionsList.appendChild(label);
+      });
+
+      prevBtn.disabled = step === 0;
+      nextBtn.textContent = step === questions.length - 1 ? "Ver Minha Rotina →" : "Próxima →";
+    }
+
+    prevBtn.addEventListener("click", () => {
+      if (step > 0) {
+        step--;
+        renderStep();
+      }
+    });
+
+    nextBtn.addEventListener("click", () => {
+      if (!answers[step]) {
+        quizNotice.classList.add("show");
+        return;
+      }
+      if (step < questions.length - 1) {
+        step++;
+        renderStep();
+      } else {
+        showRoutine();
+      }
+    });
+
+    function showRoutine() {
+      quizContainer.style.display = "none";
+      resultView.classList.add("active");
+
+      const skinType = answers[0] || "normal";
+      const sensitivity = answers[1] || "moderada";
+      const goal = answers[2] || "hidratacao";
+      const texture = answers[3] || "locao";
+
+      const titles = {
+        oleosa: "Perfil Oleoso • Equilíbrio & Leveza",
+        seca: "Perfil Seco • Conforto & Barreira",
+        mista: "Perfil Misto • Harmonia da Zona T",
+        normal: "Perfil Equilibrado • Viço & Constância"
+      };
+
+      const cleansers = {
+        oleosa: "Gel de limpeza suave sem detergentes agressivos.",
+        seca: "Emulsão ou gel-creme de limpeza delicada com glicerina.",
+        mista: "Gel ou espuma leve equilibrante sem ressecar as laterais.",
+        normal: "Limpador facial suave de uso diário."
+      };
+
+      const actives = {
+        acne: "Niacinamida 5% + Zinco PCA para apoiar o equilíbrio do brilho e dos poros.",
+        hidratacao: "Ácido Hialurônico + Pantenol para retenção hídrica e maciez.",
+        uniformizar: "Niacinamida + Gluconolactona (PHA) noturna em frequência gradual.",
+        manutencao: "Ativos suaves e antioxidantes para manter o equilíbrio diário."
+      };
+
+      const textures = {
+        gel: "Hidratante em gel aquoso de absorção rápida e toque leve.",
+        locao: "Loção fluida com lipídios biomiméticos e acabamento confortável.",
+        creme: "Creme envolvente com emoliência rica para maior conforto."
+      };
+
+      const headline = titles[skinType] || "Sua Rotina Clean Skin";
+      const summary =
+        sensitivity === "sensivel"
+          ? "Priorizamos fórmulas gentis, atenção à sensibilidade e introdução gradual de ativos."
+          : "Estrutura pensada para unir conforto sensorial, clareza e constância.";
+
+      const items = [
+        { k: "01 • Limpeza", v: cleansers[skinType] },
+        { k: "02 • Tratamento Alvo", v: actives[goal] },
+        { k: "03 • Hidratação Sensorial", v: textures[texture] },
+        { k: "04 • Fotoproteção", v: "Protetor solar adequado ao seu tipo de pele e exposição diária." }
+      ];
+
+      document.getElementById("resultHeadline").textContent = headline;
+      document.getElementById("resultSummary").textContent = summary;
+
+      const routineGrid = document.getElementById("routineGrid");
+      routineGrid.replaceChildren();
+      items.forEach((it) => {
+        const cell = document.createElement("div");
+        cell.className = "routine-cell";
+
+        const h4 = document.createElement("h4");
+        h4.textContent = it.k;
+
+        const p = document.createElement("p");
+        p.textContent = it.v;
+
+        cell.appendChild(h4);
+        cell.appendChild(p);
+        routineGrid.appendChild(cell);
+      });
+
+      routineText = [
+        `Beatyfarm Clean Skin — ${headline}`,
+        summary,
+        ...items.map((it) => `${it.k}: ${it.v}`)
+      ].join("\n");
+    }
+
+    document.querySelectorAll(".chip-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const presetKey = btn.dataset.preset;
+        if (!presetKey || !ALLOWED_PRESETS.has(presetKey)) return;
+        const presets = {
+          oleosa_sensivel: ["oleosa", "sensivel", "acne", "gel", "moderada", "4passos", "sem_acido"],
+          seca_barreira: ["seca", "sensivel", "hidratacao", "creme", "moderada", "3passos", "sem_acido"],
+          mista_uniformizar: ["mista", "moderada", "uniformizar", "locao", "alta", "4passos", "acido_suave"]
+        };
+        const chosen = presets[presetKey];
+        if (!chosen) return;
+        chosen.forEach((val, i) => { answers[i] = val; });
+        saveAnswers(answers);
+        showRoutine();
+      });
+    });
+
+    copyBtn.addEventListener("click", async () => {
+      if (!routineText) return;
+      try {
+        await navigator.clipboard.writeText(routineText);
+        const prevLabel = copyBtn.textContent;
+        copyBtn.textContent = "Copiada ✓";
+        setTimeout(() => { copyBtn.textContent = prevLabel; }, 1800);
+      } catch (e) {
+        copyBtn.textContent = "Indisponível";
+      }
+    });
+
+    document.getElementById("restartBtn").addEventListener("click", () => {
+      answers.fill(null);
+      saveAnswers(answers);
+      step = 0;
+      resultView.classList.remove("active");
+      quizContainer.style.display = "block";
+      renderStep();
+    });
+
+    document.querySelectorAll(".folheto-card").forEach((card) => {
+      const tabs = card.querySelectorAll(".tab-btn");
+      const readout = card.querySelector(".tab-readout");
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => {
+            t.classList.remove("active");
+            t.setAttribute("aria-selected", "false");
+          });
+          tab.classList.add("active");
+          tab.setAttribute("aria-selected", "true");
+          readout.classList.add("is-swapping");
+          setTimeout(() => {
+            readout.textContent = escapeText(tab.dataset.info);
+            readout.classList.remove("is-swapping");
+          }, 110);
+        });
+      });
+    });
+
+    const activeA = document.getElementById("activeA");
+    const activeB = document.getElementById("activeB");
+    const comboResult = document.getElementById("comboResult");
+
+    const activeNames = {
+      niacinamida: "Niacinamida 5%",
+      ceramidas: "Ceramidas + Pantenol",
+      pha: "Ácido Mandélico / PHA",
+      hialuronico: "Ácido Hialurônico"
+    };
+
+    function renderComboBox(badgeClass, statusText, boldLead, restText) {
+      comboResult.replaceChildren();
+
+      const pill = document.createElement("span");
+      pill.className = `status-pill ${badgeClass}`;
+      pill.textContent = statusText;
+
+      const p = document.createElement("p");
+      const strong = document.createElement("strong");
+      strong.textContent = boldLead;
+      p.appendChild(strong);
+      p.appendChild(document.createTextNode(` ${restText}`));
+
+      comboResult.appendChild(pill);
+      comboResult.appendChild(p);
+    }
+
+    function updateCombo() {
+      const a = ALLOWED_ACTIVES.has(activeA.value) ? activeA.value : "niacinamida";
+      const b = ALLOWED_ACTIVES.has(activeB.value) ? activeB.value : "ceramidas";
+      const pair = [a, b].sort().join("+");
+
+      if (a === b) {
+        renderComboBox(
+          "note",
+          "Ativo Repetido",
+          `Você selecionou ${activeNames[a]}`,
+          "duas vezes. Evite duplicar o mesmo ativo na mesma etapa."
+        );
+      } else if (pair === "ceramidas+niacinamida") {
+        renderComboBox(
+          "ok",
+          "Combinação Harmoniosa",
+          "Parceria equilibrada:",
+          "a Niacinamida ajuda no controle do brilho e da barreira, enquanto Ceramidas e Pantenol trazem conforto."
+        );
+      } else if (pair === "ceramidas+hialuronico") {
+        renderComboBox(
+          "ok",
+          "Combinação Harmoniosa",
+          "Hidratação em camadas:",
+          "o Ácido Hialurônico auxilia na retenção de água e as Ceramidas apoiam o conforto da barreira."
+        );
+      } else if (pair === "hialuronico+niacinamida") {
+        renderComboBox(
+          "ok",
+          "Combinação Harmoniosa",
+          "Leveza e viço:",
+          "boa dupla para texturas aquosas ou em gel-creme, unindo hidratação leve e equilíbrio."
+        );
+      } else if (pair === "ceramidas+pha" || pair === "hialuronico+pha") {
+        renderComboBox(
+          "note",
+          "Combinação Harmoniosa",
+          "Sinergia noturna interessante:",
+          "o ativo renovador atua na textura e os hidratantes ajudam no conforto. Use protetor solar de manhã."
+        );
+      } else {
+        renderComboBox(
+          "note",
+          "Atenção ao pH & Tolerância",
+          "Introduza gradualmente:",
+          "ácidos trabalham em faixas de pH mais baixas. Observe a resposta da pele e alterne dias se precisar."
+        );
+      }
+    }
+
+    activeA.addEventListener("change", updateCombo);
+    activeB.addEventListener("change", updateCombo);
+
+    const phSlider = document.getElementById("phSlider");
+    const phBadge = document.getElementById("phBadge");
+    const phInfoBox = document.getElementById("phInfoBox");
+
+    function updatePh(val) {
+      const numeric = Number(val);
+      const clamped = Number.isFinite(numeric) ? Math.min(8.0, Math.max(3.0, numeric)) : 5.5;
+      const ph = clamped.toFixed(1);
+      let tag = "";
+      let lead = "";
+      let body = "";
+
+      if (clamped < 4.5) {
+        tag = `pH ${ph} • Ácido`;
+        lead = "Faixa ácida de renovação:";
+        body = "associada a ativos esfoliantes/renovadores. Requer atenção à sensibilidade e fotoproteção diária.";
+      } else if (clamped <= 5.8) {
+        tag = `pH ${ph} • Fisiológico`;
+        lead = "Próximo ao manto ácido da pele (4,7 a 5,5):";
+        body = "favorece o conforto e a integridade da barreira no uso diário.";
+      } else if (clamped <= 7.0) {
+        tag = `pH ${ph} • Neutro`;
+        lead = "Faixa neutra:";
+        body = "pode ser bem tolerada conforme a fórmula, mas em limpadores merece atenção à sensação após o enxágue.";
+      } else {
+        tag = `pH ${ph} • Alcalino`;
+        lead = "Faixa mais alcalina:";
+        body = "em produtos faciais, pode favorecer sensação de repuxamento ou ressecamento em peles sensíveis.";
+      }
+
+      phBadge.textContent = tag;
+      phInfoBox.replaceChildren();
+      const strong = document.createElement("strong");
+      strong.textContent = lead;
+      phInfoBox.appendChild(strong);
+      phInfoBox.appendChild(document.createTextNode(` ${body}`));
+    }
+
+    phSlider.addEventListener("input", (e) => updatePh(e.target.value));
+
+    const paletteBtn = document.getElementById("paletteBtn");
+    paletteBtn.addEventListener("click", () => {
+      const blossom = document.body.classList.toggle("palette-blossom");
+      paletteBtn.setAttribute("aria-pressed", String(blossom));
+      paletteBtn.textContent = blossom ? "✦ Papel Creme & Azul" : "♡ Papel Rosado";
+    });
+
+    const navLinks = document.querySelectorAll(".nav-link[data-section]");
+    const sections = Array.from(navLinks)
+      .map((l) => document.getElementById(l.dataset.section))
+      .filter(Boolean);
+
+    function syncNav() {
+      const pos = window.scrollY + 150;
+      let activeId = "diagnostico";
+      sections.forEach((sec) => {
+        if (sec.offsetTop <= pos) activeId = sec.id;
+      });
+      navLinks.forEach((l) => l.classList.toggle("active", l.dataset.section === activeId));
+    }
+
+    window.addEventListener("scroll", syncNav, { passive: true });
+
+    const cookieBanner = document.getElementById("cookieBanner");
+    document.getElementById("acceptCookiesBtn").addEventListener("click", acceptCookies);
+    if (!hasAcceptedCookies()) {
+      cookieBanner.classList.add("show");
+    }
+
+    const togglePrivacyBtn = document.getElementById("togglePrivacyBtn");
+    const privacyDrawer = document.getElementById("privacyDrawer");
+    if (togglePrivacyBtn && privacyDrawer) {
+      togglePrivacyBtn.addEventListener("click", () => {
+        const isOpen = privacyDrawer.classList.toggle("open");
+        togglePrivacyBtn.setAttribute("aria-expanded", String(isOpen));
+      });
+    }
+
+    renderStep();
+    if (answers.every((x) => x !== null)) showRoutine();
+    updateCombo();
+    updatePh(phSlider.value);
+    syncNav();
+  </script>
+</body>
+</html>
